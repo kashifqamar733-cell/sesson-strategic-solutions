@@ -1,0 +1,1561 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Sesson Strategic Solutions LLC is a veteran-owned small business providing military training, leadership development, Section 508 compliance, workforce development, and professional seminars to federal agencies, DoD organizations, and commercial clients. Mission-Focused. Results-Driven." />
+<meta property="og:title" content="Sesson Strategic Solutions LLC — Mission-Focused. Results-Driven." />
+<meta property="og:description" content="Veteran-owned provider of mission-ready training, leadership development, Section 508 compliance, and workforce development services." />
+<meta property="og:type" content="website" />
+<link rel="icon" href="data:," />
+<title>Sesson Strategic Solutions LLC | Mission-Ready Training &amp; Section 508 Compliance</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@500;600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --navy:#0B1F3A;
+    --navy-deep:#071528;
+    --blue:#004E92;
+    --blue-bright:#2E74B5;
+    --gold:#C89B3C;
+    --gold-dark:#A97F27;
+    --gray-bg:#F3F5F7;
+    --ink:#1B2A44;
+    --ink-soft:#46586F;
+    --line:#DCE3EC;
+    --bg:#FFFFFF;
+    --surface:#FFFFFF;
+    --header-bg:rgba(255,255,255,.96);
+    --shadow:0 10px 30px rgba(11,31,58,.10);
+    --shadow-sm:0 2px 10px rgba(11,31,58,.08);
+    --radius:10px;
+    --font-display:"Libre Franklin", "Public Sans", system-ui, sans-serif;
+    --font-body:"Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#081426;
+      --surface:#0D2142;
+      --gray-bg:#0A1B33;
+      --ink:#E9EEF5;
+      --ink-soft:#A9B8CC;
+      --line:#22385C;
+      --header-bg:rgba(8,20,38,.96);
+      --blue-bright:#6FA8DC;
+      --shadow:0 10px 30px rgba(0,0,0,.45);
+      --shadow-sm:0 2px 10px rgba(0,0,0,.4);
+    }
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:var(--font-body);
+    font-size:1rem;
+    line-height:1.65;
+    color:var(--ink);
+    background:var(--bg);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block;}
+  h1,h2,h3,h4{font-family:var(--font-display);color:var(--navy);line-height:1.16;margin:0;}
+  @media (prefers-color-scheme: dark){ h1,h2,h3,h4{color:#F2F6FB;} }
+  p{margin:0 0 1rem;}
+  a{color:var(--blue);}
+  @media (prefers-color-scheme: dark){ a{color:var(--blue-bright);} }
+  :focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:2px;}
+
+  .wrap{max-width:1200px;margin:0 auto;padding:0 1.25rem;}
+  @media (min-width:768px){ .wrap{padding:0 2rem;} }
+
+  /* ---------- Top bar ---------- */
+  .topbar{background:var(--navy);color:#C9D5E4;font-size:.82rem;}
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:2.4rem;padding-top:.3rem;padding-bottom:.3rem;}
+  .topbar .tb-badge{display:inline-flex;align-items:center;gap:.5rem;font-weight:600;letter-spacing:.02em;color:#fff;}
+  .topbar .tb-badge svg{color:var(--gold);flex:none;}
+  .topbar .tb-contact{display:none;gap:1.4rem;}
+  .topbar .tb-contact span{display:inline-flex;align-items:center;gap:.45rem;}
+  .topbar .tb-contact svg{color:var(--gold);}
+  @media (min-width:760px){ .topbar .tb-contact{display:flex;} }
+
+  /* ---------- Header / nav ---------- */
+  header.site{
+    position:sticky;top:0;z-index:100;background:var(--header-bg);
+    backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+  }
+  .header-in{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:4.6rem;}
+  .wordmark{display:flex;align-items:center;gap:.7rem;text-decoration:none;min-height:3rem;}
+  .wordmark .mark{
+    width:2.6rem;height:2.6rem;flex:none;background:var(--navy);border-radius:7px;
+    display:flex;align-items:center;justify-content:center;position:relative;
+  }
+  .wordmark .mark::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--gold);border-radius:0 0 7px 7px;}
+  .wordmark .mark span{font-family:var(--font-display);font-weight:800;font-size:1.45rem;color:#fff;line-height:1;padding-bottom:3px;}
+  .wordmark .wm-text{display:flex;flex-direction:column;line-height:1.12;}
+  .wordmark .wm-name{font-family:var(--font-display);font-weight:800;font-size:1.28rem;letter-spacing:.06em;color:var(--navy);}
+  @media (prefers-color-scheme: dark){ .wordmark .wm-name{color:#F2F6FB;} }
+  .wordmark .wm-sub{font-size:.6rem;font-weight:700;letter-spacing:.24em;color:var(--gold-dark);}
+  @media (prefers-color-scheme: dark){ .wordmark .wm-sub{color:var(--gold);} }
+
+  nav.main{display:none;}
+  nav.main ul{list-style:none;margin:0;padding:0;display:flex;align-items:center;gap:.25rem;}
+  nav.main a{
+    display:inline-flex;align-items:center;min-height:2.75rem;padding:.4rem .8rem;
+    color:var(--ink);text-decoration:none;font-weight:600;font-size:.95rem;border-radius:6px;
+  }
+  nav.main a:hover{color:var(--blue);background:var(--gray-bg);}
+  @media (prefers-color-scheme: dark){ nav.main a:hover{color:var(--blue-bright);} }
+  nav.main a[aria-current="page"]{color:var(--blue);box-shadow:inset 0 -3px 0 var(--gold);}
+  @media (prefers-color-scheme: dark){ nav.main a[aria-current="page"]{color:#fff;} }
+  @media (min-width:1020px){ nav.main{display:block;} }
+
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.55rem;
+    min-height:3rem;padding:.65rem 1.5rem;border-radius:7px;border:1px solid transparent;
+    font-family:var(--font-body);font-weight:700;font-size:.98rem;text-decoration:none;
+    cursor:pointer;transition:background .18s ease, color .18s ease, border-color .18s ease;
+    text-align:center;
+  }
+  .btn svg{flex:none;}
+  .btn-gold{background:var(--gold);color:#0B1F3A;border-color:var(--gold);}
+  .btn-gold:hover{background:#D8AC4E;border-color:#D8AC4E;color:#0B1F3A;}
+  .btn-navy{background:var(--navy);color:#fff;border-color:var(--navy);}
+  .btn-navy:hover{background:var(--blue);border-color:var(--blue);color:#fff;}
+  .btn-outline-w{background:transparent;color:#fff;border-color:rgba(255,255,255,.65);}
+  .btn-outline-w:hover{border-color:#fff;background:rgba(255,255,255,.1);color:#fff;}
+  .btn-outline{background:transparent;color:var(--navy);border-color:var(--navy);}
+  @media (prefers-color-scheme: dark){ .btn-outline{color:#F2F6FB;border-color:#5B7699;} }
+  .btn-outline:hover{border-color:var(--blue);color:var(--blue);}
+  .btn-sm{min-height:2.75rem;padding:.5rem 1.1rem;font-size:.92rem;}
+  .header-cta{display:none;}
+  @media (min-width:1020px){ .header-cta{display:inline-flex;} }
+
+  .menu-btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+    width:3rem;height:3rem;border:1px solid var(--line);border-radius:8px;
+    background:var(--surface);color:var(--ink);cursor:pointer;font-weight:600;
+  }
+  @media (min-width:1020px){ .menu-btn{display:none;} }
+  .mobile-menu{display:none;border-top:1px solid var(--line);background:var(--surface);}
+  .mobile-menu.open{display:block;}
+  .mobile-menu ul{list-style:none;margin:0;padding:.6rem 1.25rem 1.1rem;}
+  .mobile-menu a{
+    display:flex;align-items:center;min-height:3rem;padding:.4rem .4rem;color:var(--ink);
+    text-decoration:none;font-weight:600;border-bottom:1px solid var(--line);
+  }
+  .mobile-menu li:last-child a{border-bottom:none;}
+  .mobile-menu a[aria-current="page"]{color:var(--blue);}
+  .mobile-menu .btn{width:100%;margin-top:.7rem;}
+
+  /* ---------- Page switching ---------- */
+  .page{display:none;}
+  .page.active{display:block;}
+  .page:focus{outline:none;}
+
+  /* ---------- Hero ---------- */
+  .hero{position:relative;background:var(--navy);color:#fff;overflow:hidden;}
+  .hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 38%;}
+  .hero-shade{position:absolute;inset:0;background:linear-gradient(90deg, rgba(7,21,40,.93) 0%, rgba(7,21,40,.82) 46%, rgba(7,21,40,.38) 78%, rgba(7,21,40,.25) 100%);}
+  @media (max-width:759px){
+    .hero-shade{background:linear-gradient(180deg, rgba(7,21,40,.90) 0%, rgba(7,21,40,.84) 55%, rgba(7,21,40,.78) 100%);}
+  }
+  .hero-in{position:relative;padding:4.5rem 0 4.2rem;max-width:44rem;}
+  @media (min-width:900px){ .hero-in{padding:6.2rem 0 5.6rem;} }
+  .hero h1{color:#fff;font-size:clamp(2.35rem,5.2vw,3.75rem);font-weight:800;letter-spacing:-.01em;margin-bottom:1.1rem;}
+  .hero .tagline{
+    font-family:var(--font-display);font-weight:700;font-size:clamp(1.05rem,2vw,1.3rem);
+    color:var(--gold);letter-spacing:.01em;margin-bottom:1rem;display:flex;align-items:center;gap:.8rem;
+  }
+  .hero .tagline::before{content:"";width:2.6rem;height:3px;background:var(--gold);flex:none;}
+  .hero p.lede{font-size:1.13rem;line-height:1.6;color:#D8E2EE;max-width:36rem;margin-bottom:2rem;}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:.8rem;}
+  .hero-note{margin-top:1.6rem;font-size:.9rem;color:#AEC0D6;display:flex;align-items:center;gap:.5rem;}
+  .hero-note svg{color:var(--gold);flex:none;}
+
+  .eyebrow{
+    display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.18em;
+    text-transform:uppercase;color:var(--blue);margin-bottom:.9rem;
+  }
+  @media (prefers-color-scheme: dark){ .eyebrow{color:var(--blue-bright);} }
+  .eyebrow.on-dark{color:var(--gold);}
+
+  /* ---------- Trust bar ---------- */
+  .trustbar{background:var(--surface);border-bottom:1px solid var(--line);}
+  .trustbar .wrap{display:grid;grid-template-columns:1fr;gap:0;}
+  .trust-item{display:flex;gap:.9rem;align-items:flex-start;padding:1.15rem .2rem;border-bottom:1px solid var(--line);}
+  .trust-item:last-child{border-bottom:none;}
+  .trust-item svg{color:var(--blue);flex:none;margin-top:.15rem;}
+  @media (prefers-color-scheme: dark){ .trust-item svg{color:var(--gold);} }
+  .trust-item strong{display:block;font-family:var(--font-display);font-size:.98rem;color:var(--navy);line-height:1.3;}
+  @media (prefers-color-scheme: dark){ .trust-item strong{color:#F2F6FB;} }
+  .trust-item span{font-size:.88rem;color:var(--ink-soft);line-height:1.45;display:block;}
+  @media (min-width:760px){
+    .trustbar .wrap{grid-template-columns:repeat(2,1fr);column-gap:2.2rem;}
+  }
+  @media (min-width:1080px){
+    .trustbar .wrap{grid-template-columns:repeat(4,1fr);}
+    .trust-item{border-bottom:none;border-left:1px solid var(--line);padding-left:1.3rem;}
+    .trust-item:first-child{border-left:none;padding-left:.2rem;}
+  }
+
+  /* ---------- Sections ---------- */
+  section.band{padding:4.2rem 0;}
+  @media (min-width:900px){ section.band{padding:5.4rem 0;} }
+  section.band.gray{background:var(--gray-bg);}
+  section.band.navy{background:var(--navy);color:#D8E2EE;}
+  section.band.navy h2, section.band.navy h3{color:#fff;}
+  .sec-head{max-width:46rem;margin-bottom:2.6rem;}
+  .sec-head.center{margin-left:auto;margin-right:auto;text-align:center;}
+  .sec-head h2{font-size:clamp(1.85rem,3.4vw,2.5rem);font-weight:700;margin-bottom:.8rem;}
+  .sec-head p{color:var(--ink-soft);font-size:1.06rem;margin:0;}
+  section.band.navy .sec-head p{color:#B9C9DC;}
+
+  /* ---------- Service cards ---------- */
+  .svc-grid{display:grid;grid-template-columns:1fr;gap:1.4rem;}
+  @media (min-width:640px){ .svc-grid{grid-template-columns:repeat(2,1fr);} }
+  @media (min-width:1020px){ .svc-grid{grid-template-columns:repeat(3,1fr);} }
+  @media (min-width:1280px){ .svc-grid{grid-template-columns:repeat(5,1fr);} .svc-grid .svc-card img{height:9.5rem;} .svc-grid .svc-card .sc-body{padding:1.15rem 1.1rem 1.3rem;} }
+  .svc-card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow-sm);
+  }
+  .svc-card img{width:100%;height:11rem;object-fit:cover;}
+  .svc-card .sc-body{padding:1.35rem 1.35rem 1.5rem;display:flex;flex-direction:column;flex:1;}
+  .svc-card h3{font-size:1.18rem;margin-bottom:.55rem;}
+  .svc-card p{font-size:.94rem;color:var(--ink-soft);margin-bottom:1.1rem;}
+  .svc-card .sc-link{
+    margin-top:auto;display:inline-flex;align-items:center;gap:.45rem;font-weight:700;
+    color:var(--blue);text-decoration:none;min-height:2.4rem;
+  }
+  @media (prefers-color-scheme: dark){ .svc-card .sc-link{color:var(--blue-bright);} }
+  .svc-card .sc-link:hover{text-decoration:underline;}
+
+  /* ---------- Split rows ---------- */
+  .split{display:grid;grid-template-columns:1fr;gap:2.2rem;align-items:center;}
+  @media (min-width:920px){ .split{grid-template-columns:1fr 1fr;gap:3.6rem;} .split.flip .split-media{order:2;} }
+  .split-media img{width:100%;height:100%;max-height:26rem;object-fit:cover;border-radius:var(--radius);box-shadow:var(--shadow);}
+  .split h2{font-size:clamp(1.8rem,3.2vw,2.4rem);margin-bottom:.9rem;}
+  .split p{color:var(--ink-soft);}
+  .tick-list{list-style:none;margin:1.2rem 0 1.6rem;padding:0;}
+  .tick-list li{display:flex;gap:.7rem;padding:.42rem 0;align-items:flex-start;}
+  .tick-list svg{color:var(--gold-dark);flex:none;margin-top:.28rem;}
+  @media (prefers-color-scheme: dark){ .tick-list svg{color:var(--gold);} }
+  .tick-list strong{color:var(--ink);}
+
+  /* ---------- Audience ---------- */
+  .aud-grid{display:grid;grid-template-columns:1fr;gap:.9rem;}
+  @media (min-width:640px){ .aud-grid{grid-template-columns:repeat(2,1fr);} }
+  @media (min-width:1020px){ .aud-grid{grid-template-columns:repeat(3,1fr);} }
+  .aud-item{
+    display:flex;gap:.85rem;align-items:flex-start;padding:1.05rem 1.15rem;
+    border:1px solid #2A4468;border-radius:8px;background:rgba(255,255,255,.03);
+  }
+  .aud-item svg{color:var(--gold);flex:none;margin-top:.2rem;}
+  .aud-item strong{display:block;color:#fff;font-family:var(--font-display);font-size:1rem;line-height:1.35;}
+  .aud-item span{font-size:.88rem;color:#AEC0D6;line-height:1.45;display:block;}
+
+  /* ---------- Values ---------- */
+  .val-grid{display:grid;grid-template-columns:1fr;gap:1.2rem;}
+  @media (min-width:640px){ .val-grid{grid-template-columns:repeat(2,1fr);} }
+  @media (min-width:1020px){ .val-grid{grid-template-columns:repeat(3,1fr);} }
+  .val-card{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:8px;padding:1.5rem;box-shadow:var(--shadow-sm);}
+  .val-card h3{font-size:1.12rem;margin-bottom:.5rem;}
+  .val-card p{font-size:.94rem;color:var(--ink-soft);margin:0;}
+
+  /* ---------- Service detail sections ---------- */
+  .svc-detail{padding:3.6rem 0;border-bottom:1px solid var(--line);}
+  .svc-detail:last-of-type{border-bottom:none;}
+  .svc-detail .split{align-items:start;}
+  .svc-detail h2{font-size:clamp(1.7rem,3vw,2.2rem);}
+  .svc-detail .sd-num{
+    font-family:var(--font-display);font-weight:800;font-size:.85rem;letter-spacing:.16em;
+    color:var(--gold-dark);display:block;margin-bottom:.6rem;
+  }
+  @media (prefers-color-scheme: dark){ .svc-detail .sd-num{color:var(--gold);} }
+  .item-list{list-style:none;margin:1.1rem 0 0;padding:0;display:grid;grid-template-columns:1fr;gap:.2rem;}
+  @media (min-width:560px){ .item-list{grid-template-columns:1fr 1fr;column-gap:1.6rem;} }
+  .item-list li{display:flex;gap:.65rem;align-items:flex-start;padding:.5rem 0;border-bottom:1px solid var(--line);font-weight:500;}
+  .item-list li svg{color:var(--blue);flex:none;margin-top:.3rem;}
+  @media (prefers-color-scheme: dark){ .item-list li svg{color:var(--gold);} }
+
+  /* ---------- Page hero (subpages) ---------- */
+  .page-hero{background:var(--navy);color:#D8E2EE;position:relative;overflow:hidden;}
+  .page-hero .wrap{position:relative;padding-top:3.4rem;padding-bottom:3.4rem;}
+  @media (min-width:900px){ .page-hero .wrap{padding-top:4.4rem;padding-bottom:4.4rem;} }
+  .page-hero h1{color:#fff;font-size:clamp(2.1rem,4.4vw,3.1rem);font-weight:800;margin-bottom:.8rem;}
+  .page-hero p{max-width:42rem;font-size:1.08rem;margin:0;}
+  .page-hero .ph-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.16;}
+  .page-hero .crumb{font-size:.85rem;font-weight:600;letter-spacing:.05em;color:#AEC0D6;margin-bottom:1rem;display:block;}
+  .page-hero .crumb b{color:var(--gold);font-weight:700;}
+
+  /* ---------- Capability document ---------- */
+  .cap-sheet{
+    background:#fff;color:#1B2A44;border:1px solid var(--line);border-radius:6px;
+    box-shadow:var(--shadow);overflow:hidden;max-width:56rem;margin:0 auto;
+  }
+  .cap-head{background:#0B1F3A;color:#fff;padding:1.7rem 1.8rem;border-bottom:5px solid #C89B3C;}
+  .cap-head .ch-name{font-family:var(--font-display);font-weight:800;font-size:clamp(1.25rem,3vw,1.7rem);letter-spacing:.02em;line-height:1.2;}
+  .cap-head .ch-tag{color:#C89B3C;font-weight:700;font-family:var(--font-display);margin-top:.3rem;}
+  .cap-head .ch-meta{display:flex;flex-wrap:wrap;gap:.4rem 1.6rem;margin-top:.7rem;font-size:.88rem;color:#C9D5E4;}
+  .cap-body{padding:1.8rem;}
+  @media (min-width:760px){ .cap-body{padding:2.2rem 2.4rem;} .cap-head{padding:2rem 2.4rem;} }
+  .cap-body h3{color:#0B1F3A;font-size:1rem;letter-spacing:.12em;margin:1.5rem 0 .6rem;}
+  .cap-body h3:first-child{margin-top:0;}
+  .cap-body p{color:#33445E;font-size:.96rem;}
+  .cap-comp{display:grid;grid-template-columns:1fr;gap:1rem;}
+  @media (min-width:640px){ .cap-comp{grid-template-columns:1fr 1fr;} }
+  .cap-comp .cc{background:#F3F5F7;border:1px solid #DCE3EC;border-radius:6px;padding:1rem 1.1rem;}
+  .cap-comp .cc h4{color:#004E92;font-size:.98rem;margin-bottom:.45rem;}
+  .cap-comp .cc ul{list-style:none;margin:0;padding:0;}
+  .cap-comp .cc li{font-size:.9rem;color:#33445E;padding:.16rem 0 .16rem .95rem;position:relative;}
+  .cap-comp .cc li::before{content:"";position:absolute;left:0;top:.62em;width:.42rem;height:.42rem;background:#C89B3C;}
+  .cap-body ul.plain{list-style:none;margin:0;padding:0;}
+  .cap-body ul.plain li{padding:.3rem 0 .3rem 1.15rem;position:relative;font-size:.96rem;color:#33445E;}
+  .cap-body ul.plain li::before{content:"";position:absolute;left:0;top:.68em;width:.45rem;height:.45rem;background:#C89B3C;}
+  .cap-info{display:grid;grid-template-columns:1fr;gap:.4rem 2rem;border-top:2px solid #C89B3C;margin-top:1.6rem;padding-top:1.1rem;font-size:.92rem;}
+  @media (min-width:640px){ .cap-info{grid-template-columns:1fr 1fr;} }
+  .cap-info div{display:flex;gap:.6rem;}
+  .cap-info dt{font-weight:700;color:#0B1F3A;min-width:7.2rem;}
+  .cap-info dd{margin:0;color:#33445E;}
+  .cap-actions{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;margin-bottom:2.2rem;}
+
+  /* ---------- Contact ---------- */
+  .contact-grid{display:grid;grid-template-columns:1fr;gap:2.4rem;}
+  @media (min-width:920px){ .contact-grid{grid-template-columns:22rem 1fr;gap:3.4rem;} }
+  .cinfo-card{border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;background:var(--surface);box-shadow:var(--shadow-sm);margin-bottom:1.1rem;}
+  .cinfo-card h3{font-size:1.02rem;margin-bottom:.9rem;display:flex;align-items:center;gap:.6rem;}
+  .cinfo-card h3 svg{color:var(--blue);}
+  @media (prefers-color-scheme: dark){ .cinfo-card h3 svg{color:var(--gold);} }
+  .cinfo-row{display:flex;gap:.8rem;padding:.55rem 0;border-bottom:1px solid var(--line);align-items:flex-start;}
+  .cinfo-row:last-child{border-bottom:none;padding-bottom:0;}
+  .cinfo-row svg{color:var(--gold-dark);flex:none;margin-top:.25rem;}
+  @media (prefers-color-scheme: dark){ .cinfo-row svg{color:var(--gold);} }
+  .cinfo-row strong{display:block;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);}
+  .cinfo-row span{font-weight:600;}
+  form.consult{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);padding:1.6rem;}
+  @media (min-width:760px){ form.consult{padding:2.2rem;} }
+  .f-grid{display:grid;grid-template-columns:1fr;gap:1.1rem;}
+  @media (min-width:640px){ .f-grid{grid-template-columns:1fr 1fr;} .f-full{grid-column:1 / -1;} }
+  label.flabel{display:block;font-weight:600;font-size:.92rem;margin-bottom:.4rem;}
+  label.flabel .req{color:#B3261E;}
+  @media (prefers-color-scheme: dark){ label.flabel .req{color:#F2B8B5;} }
+  input.finput, select.finput, textarea.finput{
+    width:100%;min-height:3rem;padding:.65rem .85rem;border:1px solid var(--line);border-radius:7px;
+    font-family:var(--font-body);font-size:1rem;color:var(--ink);background:var(--bg);
+  }
+  textarea.finput{min-height:8rem;resize:vertical;}
+  input.finput:focus, select.finput:focus, textarea.finput:focus{outline:3px solid rgba(200,155,60,.55);outline-offset:1px;border-color:var(--gold-dark);}
+  .form-note{font-size:.88rem;color:var(--ink-soft);margin-top:1rem;}
+  .thanks{
+    display:none;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--gold);
+    border-radius:var(--radius);box-shadow:var(--shadow-sm);padding:2.4rem 1.8rem;text-align:center;
+  }
+  .thanks.show{display:block;}
+  .thanks .t-icon{
+    width:4rem;height:4rem;margin:0 auto 1.1rem;border-radius:50%;background:var(--navy);
+    display:flex;align-items:center;justify-content:center;color:var(--gold);
+  }
+  .thanks h3{font-size:1.5rem;margin-bottom:.6rem;}
+  .thanks p{color:var(--ink-soft);max-width:30rem;margin-left:auto;margin-right:auto;}
+
+  /* ---------- CTA band ---------- */
+  .cta-band{background:linear-gradient(120deg, var(--navy) 55%, #12315E 100%);color:#D8E2EE;}
+  .cta-band .wrap{display:flex;flex-direction:column;gap:1.4rem;padding-top:3rem;padding-bottom:3rem;}
+  @media (min-width:860px){ .cta-band .wrap{flex-direction:row;align-items:center;justify-content:space-between;} }
+  .cta-band h2{color:#fff;font-size:clamp(1.6rem,3vw,2.1rem);margin-bottom:.4rem;}
+  .cta-band p{margin:0;max-width:38rem;}
+
+  /* ---------- Footer ---------- */
+  footer.site{background:var(--navy-deep);color:#AEC0D6;}
+  .foot-grid{display:grid;grid-template-columns:1fr;gap:2.2rem;padding:3.4rem 0 2.4rem;}
+  @media (min-width:760px){ .foot-grid{grid-template-columns:1.5fr 1fr 1fr 1.2fr;} }
+  footer.site h3{color:#fff;font-size:.95rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:1rem;}
+  footer.site ul{list-style:none;margin:0;padding:0;}
+  footer.site li{margin-bottom:.35rem;}
+  footer.site a{color:#AEC0D6;text-decoration:none;display:inline-flex;align-items:center;min-height:2rem;}
+  footer.site a:hover{color:#fff;text-decoration:underline;}
+  .foot-brand p{font-size:.93rem;max-width:20rem;}
+  .foot-brand .fb-tag{color:var(--gold);font-family:var(--font-display);font-weight:700;}
+  .foot-word{display:flex;align-items:center;gap:.65rem;margin-bottom:1rem;}
+  .foot-word .mark{width:2.3rem;height:2.3rem;background:#fff;border-radius:6px;display:flex;align-items:center;justify-content:center;position:relative;flex:none;}
+  .foot-word .mark::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--gold);border-radius:0 0 6px 6px;}
+  .foot-word .mark span{font-family:var(--font-display);font-weight:800;font-size:1.25rem;color:var(--navy);padding-bottom:3px;}
+  .foot-word .wm-name{font-family:var(--font-display);font-weight:800;letter-spacing:.06em;color:#fff;font-size:1.15rem;line-height:1.1;}
+  .foot-word .wm-sub{font-size:.56rem;font-weight:700;letter-spacing:.24em;color:var(--gold);}
+  .foot-contact li{display:flex;gap:.6rem;align-items:flex-start;}
+  .foot-contact svg{color:var(--gold);flex:none;margin-top:.3rem;}
+  .foot-bottom{border-top:1px solid #1D3557;padding:1.2rem 0 1.4rem;font-size:.86rem;display:flex;flex-wrap:wrap;gap:.5rem 2rem;justify-content:space-between;}
+
+  /* ---------- Service icon strip (home) ---------- */
+  .svc-strip{background:var(--surface);border-bottom:1px solid var(--line);}
+  .svc-strip .wrap{display:grid;grid-template-columns:repeat(2,1fr);padding-top:.4rem;padding-bottom:.4rem;}
+  @media (min-width:640px){ .svc-strip .wrap{grid-template-columns:repeat(3,1fr);} }
+  @media (min-width:1020px){ .svc-strip .wrap{grid-template-columns:repeat(5,1fr);} }
+  .svc-strip a{
+    display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:.6rem;
+    text-align:center;padding:1.4rem .7rem;color:var(--navy);text-decoration:none;
+    font-family:var(--font-display);font-weight:700;font-size:.95rem;line-height:1.3;border-radius:8px;
+  }
+  @media (prefers-color-scheme: dark){ .svc-strip a{color:#F2F6FB;} }
+  .svc-strip a:hover{background:var(--gray-bg);color:var(--blue);}
+  @media (prefers-color-scheme: dark){ .svc-strip a:hover{color:var(--gold);} }
+  .svc-strip a svg{color:var(--gold-dark);flex:none;}
+  @media (prefers-color-scheme: dark){ .svc-strip a svg{color:var(--gold);} }
+
+  /* ---------- Stats strip (home) ---------- */
+  .stats-strip{background:var(--navy);color:#fff;}
+  .stats-strip .wrap{display:grid;grid-template-columns:repeat(2,1fr);gap:1.8rem 1rem;padding-top:2.2rem;padding-bottom:2.2rem;}
+  @media (min-width:1020px){ .stats-strip .wrap{grid-template-columns:repeat(4,1fr);} }
+  .stat{text-align:center;padding:0 .5rem;}
+  .stat svg{color:var(--gold);margin:0 auto .55rem;}
+  .stat .stat-num{display:block;font-family:var(--font-display);font-weight:800;font-size:clamp(1.9rem,3.4vw,2.55rem);color:#fff;line-height:1.1;}
+  .stat .stat-num em{font-style:normal;color:var(--gold);}
+  .stat .stat-label{display:block;font-size:.92rem;color:#C9D5E4;font-weight:600;margin-top:.2rem;}
+
+  /* ---------- Trust banner ---------- */
+  .trust-banner{background:linear-gradient(120deg, var(--blue) 0%, #0A2C57 100%);color:#E4EDF7;}
+  .trust-banner .wrap{display:flex;flex-direction:column;gap:1.2rem;padding-top:2.5rem;padding-bottom:2.5rem;}
+  @media (min-width:860px){ .trust-banner .wrap{flex-direction:row;align-items:center;justify-content:space-between;} }
+  .trust-banner h2{color:#fff;font-size:clamp(1.55rem,2.8vw,2.05rem);margin-bottom:.35rem;}
+  .trust-banner p{margin:0;max-width:38rem;}
+  .trust-banner .btn{flex:none;}
+
+  /* ---------- Tagline strip ---------- */
+  .tagline-strip{background:var(--gray-bg);border-bottom:1px solid var(--line);}
+  .tagline-strip .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:.9rem 2.4rem;padding-top:1.25rem;padding-bottom:1.25rem;}
+  .tagline-strip .ts-tag{font-family:var(--font-display);font-weight:800;font-style:italic;font-size:clamp(1.25rem,2.6vw,1.65rem);color:var(--navy);}
+  @media (prefers-color-scheme: dark){ .tagline-strip .ts-tag{color:#F2F6FB;} }
+  .ts-badge{display:inline-flex;align-items:center;gap:.55rem;font-weight:700;font-size:.92rem;color:var(--ink);}
+  .ts-badge svg{color:var(--gold-dark);flex:none;}
+  @media (prefers-color-scheme: dark){ .ts-badge svg{color:var(--gold);} }
+
+  /* ---------- About: mission/vision + values ---------- */
+  .sub-h{font-size:1.32rem;margin:1.7rem 0 .55rem;}
+  .val-grid5{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;}
+  @media (min-width:640px){ .val-grid5{grid-template-columns:repeat(3,1fr);} }
+  @media (min-width:1020px){ .val-grid5{grid-template-columns:repeat(5,1fr);} }
+  .val5{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1.45rem 1rem 1.3rem;text-align:center;box-shadow:var(--shadow-sm);}
+  .val5 .v-ico{width:3.2rem;height:3.2rem;margin:0 auto .8rem;border-radius:50%;background:var(--gray-bg);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:var(--gold-dark);}
+  @media (prefers-color-scheme: dark){ .val5 .v-ico{color:var(--gold);} }
+  .val5 h3{font-size:1.02rem;}
+  .val5 p{font-size:.85rem;color:var(--ink-soft);margin:.45rem 0 0;}
+
+  /* ---------- Veteran-owned block badge ---------- */
+  .vet-media{position:relative;}
+  .vet-badge{
+    position:absolute;right:1rem;bottom:1rem;background:var(--navy);color:#fff;
+    border:2px solid var(--gold);border-radius:10px;padding:.75rem 1rem;text-align:center;
+    font-family:var(--font-display);box-shadow:var(--shadow);max-width:11rem;
+  }
+  .vet-badge .vb-star{color:var(--gold);display:flex;justify-content:center;margin-bottom:.3rem;}
+  .vet-badge strong{display:block;font-size:.78rem;letter-spacing:.13em;line-height:1.4;}
+  .vet-badge span{display:block;font-size:.6rem;letter-spacing:.3em;color:var(--gold);font-weight:700;margin-top:.15rem;}
+
+  /* ---------- Seminar strip (services) ---------- */
+  .seminar-strip{background:var(--navy);color:#D8E2EE;}
+  .seminar-strip .wrap{display:flex;flex-direction:column;gap:1rem;padding-top:1.9rem;padding-bottom:1.9rem;}
+  @media (min-width:860px){ .seminar-strip .wrap{flex-direction:row;align-items:center;gap:1.7rem;} .seminar-strip .btn{margin-left:auto;} }
+  .seminar-strip .ss-ico{color:var(--gold);flex:none;}
+  .seminar-strip h3{color:#fff;font-size:1.3rem;margin-bottom:.25rem;}
+  .seminar-strip p{margin:0;font-size:.95rem;max-width:44rem;}
+  .seminar-strip .btn{flex:none;}
+
+  /* ---------- Capability strip (contact) ---------- */
+  .cap-strip{
+    margin-top:2.4rem;background:var(--navy);color:#D8E2EE;border-radius:var(--radius);
+    padding:1.6rem;display:flex;flex-direction:column;gap:1.1rem;box-shadow:var(--shadow-sm);
+  }
+  @media (min-width:760px){ .cap-strip{flex-direction:row;align-items:center;gap:1.6rem;} .cap-strip .btn{margin-left:auto;} }
+  .cap-strip .cs-ico{color:var(--gold);flex:none;}
+  .cap-strip h3{color:#fff;font-size:1.18rem;margin-bottom:.25rem;}
+  .cap-strip p{margin:0;font-size:.94rem;max-width:40rem;}
+  .cap-strip .btn{flex:none;}
+  .contact-grid .cap-strip{grid-column:1 / -1;}
+
+  /* ---------- Footer social ---------- */
+  .foot-social{display:flex;gap:.6rem;margin-top:1.15rem;}
+  .foot-social a{
+    width:2.6rem;height:2.6rem;border:1px solid #2A4468;border-radius:7px;
+    display:inline-flex;align-items:center;justify-content:center;color:#AEC0D6;
+  }
+  .foot-social a:hover{color:#fff;border-color:var(--gold);text-decoration:none;}
+
+  .page-hero .ph-img.strong{opacity:.32;}
+  .mark svg{display:block;}
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    *{transition:none !important;}
+  }
+  @media print{
+    header.site, .topbar, footer.site, .cap-actions, .cta-band, .no-print{display:none !important;}
+    .page{display:none !important;}
+    .page.active{display:block !important;}
+    body{background:#fff;}
+  }
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="wrap">
+    <span class="tb-badge">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="m9 11.5 2 2 4-4.5"/></svg>
+      Veteran-Owned Small Business
+    </span>
+    <div class="tb-contact" aria-label="Contact summary">
+      <span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg>
+        Phone: [to be provided]
+      </span>
+      <span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+        Email: [to be provided]
+      </span>
+    </div>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap header-in">
+    <a class="wordmark" href="#home" data-nav="home" aria-label="Sesson Strategic Solutions LLC — home">
+      <span class="mark" aria-hidden="true"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="#C89B3C" stroke-width="1.7" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="M12 6.1l1.75 3.55 3.92.57-2.84 2.77.67 3.9L12 15.05l-3.5 1.84.67-3.9-2.84-2.77 3.92-.57z" fill="#C89B3C" stroke="none"/></svg></span>
+      <span class="wm-text">
+        <span class="wm-name">SESSON</span>
+        <span class="wm-sub">STRATEGIC SOLUTIONS LLC</span>
+      </span>
+    </a>
+    <nav class="main" aria-label="Primary">
+      <ul>
+        <li><a href="#home" data-nav="home">Home</a></li>
+        <li><a href="#about" data-nav="about">About Us</a></li>
+        <li><a href="#services" data-nav="services">Services</a></li>
+        <li><a href="#capability" data-nav="capability">Capability Statement</a></li>
+        <li><a href="#contact" data-nav="contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-gold btn-sm header-cta" href="#contact" data-nav="contact">Request Consultation</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open navigation menu">
+      <svg id="menuIconOpen" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <svg id="menuIconClose" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="display:none"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#home" data-nav="home">Home</a></li>
+      <li><a href="#about" data-nav="about">About Us</a></li>
+      <li><a href="#services" data-nav="services">Services</a></li>
+      <li><a href="#capability" data-nav="capability">Capability Statement</a></li>
+      <li><a href="#contact" data-nav="contact">Contact</a></li>
+      <li><a class="btn btn-gold" href="#contact" data-nav="contact">Request Consultation</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============================= HOME ============================= -->
+<section class="page" id="page-home" data-page="home" aria-label="Home">
+  <div class="hero">
+    <img class="hero-img" src="assets/hero-military.jpg" alt="Soldiers silhouetted on a ridge at sunset as helicopters fly overhead during a training exercise" fetchpriority="high" />
+    <div class="hero-shade" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="hero-in">
+        <h1>Mission-Ready Training and Compliance Solutions</h1>
+        <p class="tagline">Mission-Focused. Results-Driven.</p>
+        <p class="lede">A veteran-owned consulting firm providing military training, leadership development, Section 508 compliance services, workforce development, and professional seminars.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-gold" href="#contact" data-nav="contact">Request Consultation
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-outline-w" href="#services" data-nav="services">Explore Our Services</a>
+          <a class="btn btn-outline-w" href="assets/capability-statement.pdf" download="Sesson-Strategic-Solutions-Capability-Statement.pdf">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
+            Download Capability Statement
+          </a>
+        </div>
+        <p class="hero-note">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="m9 11.5 2 2 4-4.5"/></svg>
+          Veteran-owned and veteran-led — supporting federal, DoD, and commercial missions nationwide.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="svc-strip" aria-label="Our five core services">
+    <div class="wrap">
+      <a href="#services" data-nav="services" data-scrollto="svc-military">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m17 11-5-5-5 5"/><path d="m17 18-5-5-5 5"/></svg>
+        Military Training
+      </a>
+      <a href="#services" data-nav="services" data-scrollto="svc-leadership">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        Leadership Development
+      </a>
+      <a href="#services" data-nav="services" data-scrollto="svc-508">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2"/><path d="M4 9.5c2.7.6 5.3.9 8 .9s5.3-.3 8-.9"/><path d="M12 10.5v4l3.2 5"/><path d="M12 14.5 8.8 19.5"/></svg>
+        Section 508 Compliance
+      </a>
+      <a href="#services" data-nav="services" data-scrollto="svc-workforce">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></svg>
+        Workforce Development
+      </a>
+      <a href="#services" data-nav="services" data-scrollto="svc-seminars">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="13" rx="2"/><path d="M12 16v3"/><path d="m9 22 3-3 3 3"/></svg>
+        Professional Seminars
+      </a>
+    </div>
+  </div>
+
+  <div class="stats-strip" aria-label="Program results at a glance">
+    <div class="wrap">
+      <div class="stat">
+        <svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        <span class="stat-num">1,500<em>+</em></span>
+        <span class="stat-label">Professionals Trained</span>
+      </div>
+      <div class="stat">
+        <svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 9 4.9-9 4.9-9-4.9z"/><path d="m3 11.9 9 4.9 9-4.9"/><path d="m3 16.9 9 4.9 9-4.9"/></svg>
+        <span class="stat-num">400<em>+</em></span>
+        <span class="stat-label">Programs Delivered</span>
+      </div>
+      <div class="stat">
+        <svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8"/><path d="M12 17v4"/><path d="M7 4h10v6a5 5 0 0 1-10 0z"/><path d="M7 6H4a2 2 0 0 0 0 4h3"/><path d="M17 6h3a2 2 0 0 1 0 4h-3"/></svg>
+        <span class="stat-num">30<em>+</em></span>
+        <span class="stat-label">Engagement Types</span>
+      </div>
+      <div class="stat">
+        <svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="m9 11.5 2 2 4-4.5"/></svg>
+        <span class="stat-num">96<em>%</em></span>
+        <span class="stat-label">Client Satisfaction</span>
+      </div>
+    </div>
+  </div>
+
+  <section class="band" aria-labelledby="home-svc-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">What We Do</span>
+        <h2 id="home-svc-h">Capabilities built for readiness and results</h2>
+        <p>Five practice areas, one standard: measurable outcomes delivered with military precision and professional polish.</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc-card">
+          <img src="assets/training.jpg" alt="Instructor leading a staff training session at a flip chart" loading="lazy" />
+          <div class="sc-body">
+            <h3>Military Training</h3>
+            <p>Leadership development, mission planning, readiness and staff training, and exercise development for units and defense organizations.</p>
+            <a class="sc-link" href="#services" data-nav="services" data-scrollto="svc-military">View service
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+        <article class="svc-card">
+          <img src="assets/leadership.jpg" alt="A leader presenting strategy to colleagues in a boardroom" loading="lazy" />
+          <div class="sc-body">
+            <h3>Leadership Development</h3>
+            <p>Programs that build effective, confident leaders at every level — strengthening teams, communication, and organizational effectiveness.</p>
+            <a class="sc-link" href="#services" data-nav="services" data-scrollto="svc-leadership">View service
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+        <article class="svc-card">
+          <img src="assets/accessibility.jpg" alt="Professional using a screen reader and refreshable braille display with a laptop" loading="lazy" />
+          <div class="sc-body">
+            <h3>Section 508 Compliance</h3>
+            <p>Document remediation, website accessibility reviews, compliance training, and consulting that keep your content accessible to everyone.</p>
+            <a class="sc-link" href="#services" data-nav="services" data-scrollto="svc-508">View service
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+        <article class="svc-card">
+          <img src="assets/team.jpg" alt="Professionals walking through a modern office building lobby" loading="lazy" />
+          <div class="sc-body">
+            <h3>Workforce Development</h3>
+            <p>Readiness programs that assess skills, close gaps, and prepare your workforce for the demands of the mission ahead.</p>
+            <a class="sc-link" href="#services" data-nav="services" data-scrollto="svc-workforce">View service
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+        <article class="svc-card">
+          <img src="assets/seminar.jpg" alt="Presenter addressing professionals at a seminar in a bright conference room" loading="lazy" />
+          <div class="sc-body">
+            <h3>Professional Seminars</h3>
+            <p>Facilitated seminars in leadership, team building, communication, and organizational effectiveness for teams at every level.</p>
+            <a class="sc-link" href="#services" data-nav="services" data-scrollto="svc-seminars">View service
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band gray" aria-labelledby="home-why-h">
+    <div class="wrap split">
+      <div class="split-media">
+        <img src="assets/leadership.jpg" alt="A leader presenting strategy to colleagues in a boardroom" loading="lazy" />
+      </div>
+      <div>
+        <span class="eyebrow">Why Sesson</span>
+        <h2 id="home-why-h">A partner contracting officers can rely on</h2>
+        <p>We built Sesson Strategic Solutions the way we served: prepared, accountable, and focused on the outcome. Every engagement is scoped clearly, delivered on schedule, and measured against the results you need.</p>
+        <ul class="tick-list">
+          <li>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            <span><strong>Veteran-led delivery.</strong> Instructors and consultants with first-hand operational and leadership experience.</span>
+          </li>
+          <li>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            <span><strong>Training and compliance under one roof.</strong> One accountable partner for readiness programs and accessibility.</span>
+          </li>
+          <li>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            <span><strong>Documentation you can brief.</strong> Clear deliverables, attendance and completion records, and outcome reporting.</span>
+          </li>
+          <li>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            <span><strong>Small-business responsiveness.</strong> Direct access to leadership and fast, flexible scheduling.</span>
+          </li>
+        </ul>
+        <a class="btn btn-navy" href="#about" data-nav="about">More About Us</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band navy" aria-labelledby="home-serve-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow on-dark">Who We Serve</span>
+        <h2 id="home-serve-h">Trusted across government and industry</h2>
+        <p>Our programs are designed for decision-makers and contracting officers who need a dependable partner — and teams who need to be ready.</p>
+      </div>
+      <div class="aud-grid">
+        <div class="aud-item">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V8l7-5 7 5v13"/><path d="M9 21v-4h6v4"/></svg>
+          <div><strong>Federal Government Agencies</strong><span>Training and accessibility support aligned to federal standards and timelines.</span></div>
+        </div>
+        <div class="aud-item">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/></svg>
+          <div><strong>Department of Defense Organizations</strong><span>Readiness and leadership programs informed by real service experience.</span></div>
+        </div>
+        <div class="aud-item">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg>
+          <div><strong>Military Units</strong><span>Staff training, mission planning support, and exercise development at unit level.</span></div>
+        </div>
+        <div class="aud-item">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3h5zM8 16H3v3a2 2 0 0 0 2 2h3zM16 3h3a2 2 0 0 1 2 2v3h-5zM16 16h5v3a2 2 0 0 1-2 2h-3z"/><circle cx="12" cy="12" r="2.4"/></svg>
+          <div><strong>Prime Contractors</strong><span>A qualified veteran-owned small business partner for your contract team.</span></div>
+        </div>
+        <div class="aud-item">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <div><strong>State &amp; Local Government</strong><span>Workforce development and Section 508 support for public-sector teams.</span></div>
+        </div>
+        <div class="aud-item">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 9 12 4 2 9l10 5 10-5z"/><path d="M6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5"/></svg>
+          <div><strong>Educational Institutions &amp; Commercial Organizations</strong><span>Leadership seminars and workforce programs for schools and businesses.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="trust-banner">
+    <div class="wrap">
+      <div>
+        <h2>Trusted. Experienced. Ready to Serve.</h2>
+        <p>Delivering practical solutions for mission success.</p>
+      </div>
+      <a class="btn btn-gold" href="#contact" data-nav="contact">Request a Consultation
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <div class="tagline-strip">
+    <div class="wrap">
+      <span class="ts-tag">Mission-Focused. Results-Driven.</span>
+      <span class="ts-badge">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="m9 11.5 2 2 4-4.5"/></svg>
+        Veteran-Owned
+      </span>
+      <span class="ts-badge">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 22h18"/><path d="M6 18v-7"/><path d="M10 18v-7"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="m12 2 9 5H3z"/></svg>
+        Government-Ready
+      </span>
+    </div>
+  </div>
+
+  <section class="band" aria-labelledby="home-cap-h">
+    <div class="wrap split flip">
+      <div class="split-media">
+        <img src="assets/seminar.jpg" alt="Professionals attending a Sesson training seminar" loading="lazy" />
+      </div>
+      <div>
+        <span class="eyebrow">Capability Statement</span>
+        <h2 id="home-cap-h">Review our qualifications in one page</h2>
+        <p>Our capability statement summarizes our company overview, core competencies, differentiators, and corporate data for contracting officers and teaming partners.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;">
+          <a class="btn btn-navy" href="assets/capability-statement.pdf" download="Sesson-Strategic-Solutions-Capability-Statement.pdf">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
+            Download Capability Statement
+          </a>
+          <a class="btn btn-outline" href="#capability" data-nav="capability">View Online</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="cta-band">
+    <div class="wrap">
+      <div>
+        <h2>Ready to strengthen your team's readiness?</h2>
+        <p>Tell us about your training, workforce, or accessibility requirements — we will respond with a clear, scoped consultation.</p>
+      </div>
+      <a class="btn btn-gold" href="#contact" data-nav="contact">Request a Consultation</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= ABOUT ============================= -->
+<section class="page" id="page-about" data-page="about" aria-label="About Us">
+  <div class="page-hero">
+    <img class="ph-img strong" src="assets/flag.jpg" alt="" aria-hidden="true" />
+    <div class="wrap">
+      <span class="crumb">SESSON STRATEGIC SOLUTIONS LLC <b>/</b> ABOUT US</span>
+      <h1>About Sesson Strategic Solutions LLC</h1>
+      <p>A veteran-owned consulting partner for mission success — delivering strategic training, compliance, and development solutions that drive mission success.</p>
+    </div>
+  </div>
+
+  <section class="band" aria-labelledby="about-mission-h">
+    <div class="wrap split">
+      <div class="split-media">
+        <img src="assets/capitol.jpg" alt="The United States Capitol building in Washington, DC under a clear blue sky" loading="lazy" />
+      </div>
+      <div>
+        <span class="eyebrow">Who We Are</span>
+        <h2 id="about-mission-h">Our Mission</h2>
+        <p>Sesson Strategic Solutions LLC is a veteran-owned business dedicated to providing high-quality training, compliance, and consulting services that build readiness, strengthen leadership, and drive mission success.</p>
+        <p>We are committed to delivering practical solutions that empower our clients to achieve excellence — measured the way our clients measure it: by readiness improved, leaders developed, deadlines met, and standards upheld.</p>
+        <h3 class="sub-h">Our Vision</h3>
+        <p>To be a trusted partner in building capable people, compliant organizations, and mission-ready teams.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band gray" aria-labelledby="about-story-h">
+    <div class="wrap split flip">
+      <div class="split-media">
+        <img src="assets/team.jpg" alt="Professionals walking together through a modern office lobby" loading="lazy" />
+      </div>
+      <div>
+        <span class="eyebrow">Our Story</span>
+        <h2 id="about-story-h">Veteran-owned, and proud of it</h2>
+        <p>Sesson Strategic Solutions LLC was founded by veterans who saw the same gap from two sides: organizations struggling to keep their people trained, their leaders prepared, and their documents and websites compliant — and a workforce of experienced service members ready to close it.</p>
+        <p>We bring the habits that service instills — preparation, accountability, and respect for the mission — to every classroom, exercise, seminar, and remediation project we deliver. As a veteran-owned small business, we also give prime contractors and agencies a responsive, qualified partner they can put on their team with confidence.</p>
+        <ul class="tick-list">
+          <li>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            <span><strong>Founded and led by veterans</strong> with first-hand training and leadership experience.</span>
+          </li>
+          <li>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            <span><strong>Structured for government work</strong> — clear scopes, documented deliverables, dependable schedules.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="about-vet-h">
+    <div class="wrap split">
+      <div class="split-media vet-media">
+        <img src="assets/soldier.jpg" alt="Silhouette of a soldier watching a Chinook helicopter fly across a sunset sky" loading="lazy" />
+        <div class="vet-badge" aria-hidden="true">
+          <span class="vb-star"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.95-4.7 4.58 1.1 6.47L12 17.35l-5.8 3.05 1.1-6.47L2.6 9.35l6.5-.95z"/></svg></span>
+          <strong>VETERAN OWNED</strong>
+          <span>BUSINESS</span>
+        </div>
+      </div>
+      <div>
+        <span class="eyebrow">Service in Our DNA</span>
+        <h2 id="about-vet-h">Veteran-Owned. Mission-Driven.</h2>
+        <p>Our leadership team brings extensive military experience and a deep understanding of the challenges faced by government, military, and commercial organizations.</p>
+        <p>We leverage proven strategies, innovative training approaches, and a commitment to excellence to help our clients meet their goals — with the discipline, accountability, and respect for the mission that service instills.</p>
+        <a class="btn btn-navy" href="#contact" data-nav="contact">Work With Us</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band gray" aria-labelledby="about-values-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">What We Stand For</span>
+        <h2 id="about-values-h">Our Core Values</h2>
+        <p>The values we served under still guide how we work today.</p>
+      </div>
+      <div class="val-grid5">
+        <div class="val5">
+          <div class="v-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/></svg></div>
+          <h3>Integrity</h3>
+          <p>We say what we will do, and we do what we said — in our proposals, our classrooms, and our reporting.</p>
+        </div>
+        <div class="val5">
+          <div class="v-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="m8.6 14-1.7 7 5.1-2.9 5.1 2.9-1.7-7"/></svg></div>
+          <h3>Excellence</h3>
+          <p>Good enough is not our standard. Every deliverable is reviewed against the requirement and the result it must produce.</p>
+        </div>
+        <div class="val5">
+          <div class="v-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V4c4-2.2 8 1.8 12 0v10c-4 1.8-8-2.2-12 0"/><path d="M4 22h16" stroke="none"/></svg></div>
+          <h3>Leadership</h3>
+          <p>We develop leaders at every level — and lead by example in every engagement we deliver.</p>
+        </div>
+        <div class="val5">
+          <div class="v-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg></div>
+          <h3>Readiness</h3>
+          <p>Preparation is our profession. We help organizations be ready before the mission demands it.</p>
+        </div>
+        <div class="val5">
+          <div class="v-ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 5.9 6.5.95-4.7 4.58 1.1 6.47L12 17.35l-5.8 3.05 1.1-6.47L2.6 9.35l6.5-.95z"/></svg></div>
+          <h3>Service</h3>
+          <p>We exist to support the people who serve — service members, public servants, educators, and their teams.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="about-expertise-h">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">Our Leadership</span>
+        <h2 id="about-expertise-h">Experience you can brief with confidence</h2>
+        <p>Our instructors, facilitators, and accessibility specialists combine military training experience with professional credentials in leadership development, instructional delivery, and digital accessibility.</p>
+        <ul class="tick-list">
+          <li>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            <span><strong>Military training &amp; exercise support</strong> — leadership development, mission planning, staff and readiness training.</span>
+          </li>
+          <li>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            <span><strong>Section 508 &amp; WCAG practice</strong> — remediation, audits, and training grounded in the Revised Section 508 standards.</span>
+          </li>
+          <li>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            <span><strong>Facilitation &amp; seminar delivery</strong> — engaging, structured sessions for groups from squad size to enterprise-wide.</span>
+          </li>
+        </ul>
+        <a class="btn btn-navy" href="#services" data-nav="services">See Our Services</a>
+      </div>
+      <div class="split-media">
+        <img src="assets/training.jpg" alt="Instructor guiding a training discussion with staff" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <div class="cta-band">
+    <div class="wrap">
+      <div>
+        <h2>Put a veteran-owned partner on your team</h2>
+        <p>Whether you are a contracting officer building a team or a leader planning your next training cycle, we are ready to talk.</p>
+      </div>
+      <a class="btn btn-gold" href="#contact" data-nav="contact">Request a Consultation</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= SERVICES ============================= -->
+<section class="page" id="page-services" data-page="services" aria-label="Services">
+  <div class="page-hero">
+    <img class="ph-img strong" src="assets/building.jpg" alt="" aria-hidden="true" />
+    <div class="wrap">
+      <span class="crumb">SESSON STRATEGIC SOLUTIONS LLC <b>/</b> SERVICES</span>
+      <h1>Our Services &amp; Capabilities</h1>
+      <p>Comprehensive solutions to meet your mission and organizational goals — scoped clearly, scheduled dependably, and measured by results.</p>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <article class="svc-detail" id="svc-military" aria-labelledby="svc-military-h">
+      <div class="split">
+        <div>
+          <span class="sd-num">SERVICE 01</span>
+          <h2 id="svc-military-h">Military Training</h2>
+          <p>Training designed by people who have done the job. We support units and defense organizations with structured, standards-based instruction that builds individual skill and collective readiness — from leadership development for emerging leaders to full exercise design and support.</p>
+          <ul class="item-list">
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Leadership Development</li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Mission Planning</li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Readiness Training</li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Staff Training</li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Exercise Development</li>
+          </ul>
+          <div style="margin-top:1.5rem;">
+            <a class="btn btn-navy btn-sm" href="#contact" data-nav="contact" data-service="Military Training">Request This Service</a>
+          </div>
+        </div>
+        <div class="split-media">
+          <img src="assets/training.jpg" alt="Instructor leading a staff training session" loading="lazy" />
+        </div>
+      </div>
+    </article>
+
+    <article class="svc-detail" id="svc-leadership" aria-labelledby="svc-leadership-h">
+      <div class="split">
+        <div>
+          <span class="sd-num">SERVICE 02</span>
+          <h2 id="svc-leadership-h">Leadership Development</h2>
+          <p>Strong leaders make strong missions. Our leadership development programs build effective, confident leaders at every level — from first-line supervisors to senior staff — with practical tools for decision-making, communication, and team performance that hold up under real operational demands.</p>
+          <ul class="item-list">
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Leadership Development</li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Team Building</li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Communication</li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Workforce Readiness</li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Organizational Effectiveness</li>
+          </ul>
+          <div style="margin-top:1.5rem;">
+            <a class="btn btn-navy btn-sm" href="#contact" data-nav="contact" data-service="Leadership Development">Request This Service</a>
+          </div>
+        </div>
+        <div class="split-media">
+          <img src="assets/leadership.jpg" alt="A leader presenting strategy to colleagues in a boardroom" loading="lazy" />
+        </div>
+      </div>
+    </article>
+
+    <article class="svc-detail" id="svc-508" aria-labelledby="svc-508-h">
+      <div class="split flip">
+        <div class="split-media">
+          <img src="assets/accessibility.jpg" alt="Professional working with a screen reader and refreshable braille display" loading="lazy" />
+        </div>
+        <div>
+          <span class="sd-num">SERVICE 03</span>
+          <h2 id="svc-508-h">Section 508 Compliance</h2>
+          <p>Accessibility is a requirement — and a responsibility. Our Section 508 practice helps agencies and organizations bring documents and websites into conformance with the Revised Section 508 standards and WCAG, and trains their teams to keep them that way.</p>
+          <ul class="item-list">
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Document Remediation</li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Compliance Training</li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Website Accessibility Reviews</li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Accessibility Consulting</li>
+          </ul>
+          <div style="margin-top:1.5rem;">
+            <a class="btn btn-navy btn-sm" href="#contact" data-nav="contact" data-service="Section 508 Compliance">Request This Service</a>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="svc-detail" id="svc-workforce" aria-labelledby="svc-workforce-h">
+      <div class="split">
+        <div>
+          <span class="sd-num">SERVICE 04</span>
+          <h2 id="svc-workforce-h">Workforce Development</h2>
+          <p>Strong missions need strong workforces. We help agencies and organizations assess where their people stand, close the gaps that matter, and build development programs that hold up under real operational demands.</p>
+          <ul class="item-list">
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Workforce Readiness</li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Skills Development</li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Talent Advancement</li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Organizational Growth</li>
+          </ul>
+          <div style="margin-top:1.5rem;">
+            <a class="btn btn-navy btn-sm" href="#contact" data-nav="contact" data-service="Workforce Development">Request This Service</a>
+          </div>
+        </div>
+        <div class="split-media">
+          <img src="assets/team.jpg" alt="Professionals walking through a modern office building" loading="lazy" />
+        </div>
+      </div>
+    </article>
+
+    <article class="svc-detail" id="svc-seminars" aria-labelledby="svc-seminars-h">
+      <div class="split flip">
+        <div class="split-media">
+          <img src="assets/seminar.jpg" alt="Presenter addressing professionals at a seminar" loading="lazy" />
+        </div>
+        <div>
+          <span class="sd-num">SERVICE 05</span>
+          <h2 id="svc-seminars-h">Professional Seminars</h2>
+          <p>Focused, facilitator-led seminars that give leaders and teams practical tools they can use the same week. Sessions are available on-site, virtually, or in hybrid format, and can be tailored to your organization's goals and audience.</p>
+          <ul class="item-list">
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Leadership Development</li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Team Building</li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Communication</li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Workforce Readiness</li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Organizational Effectiveness</li>
+          </ul>
+          <div style="margin-top:1.5rem;">
+            <a class="btn btn-navy btn-sm" href="#contact" data-nav="contact" data-service="Professional Seminars">Request This Service</a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <div class="seminar-strip">
+    <div class="wrap">
+      <svg class="ss-ico" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 9 12 4 2 9l10 5 10-5z"/><path d="M6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5"/><path d="M22 9v5"/></svg>
+      <div>
+        <h3>Professional Seminars</h3>
+        <p>Customized seminars and training programs that strengthen leadership, collaboration, and performance across your organization.</p>
+      </div>
+      <a class="btn btn-outline-w btn-sm" href="#contact" data-nav="contact" data-service="Professional Seminars">Learn More
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <div class="cta-band">
+    <div class="wrap">
+      <div>
+        <h2>Invest in Your People. Strengthen Your Mission.</h2>
+        <p>Contact us today to learn how our services can support your goals.</p>
+      </div>
+      <a class="btn btn-gold" href="#contact" data-nav="contact">Request a Consultation</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= CAPABILITY STATEMENT ============================= -->
+<section class="page" id="page-capability" data-page="capability" aria-label="Capability Statement">
+  <div class="page-hero">
+    <div class="wrap">
+      <span class="crumb">SESSON STRATEGIC SOLUTIONS LLC <b>/</b> CAPABILITY STATEMENT</span>
+      <h1>Capability Statement</h1>
+      <p>Our qualifications at a glance — for contracting officers, teaming partners, and procurement teams.</p>
+    </div>
+  </div>
+
+  <section class="band gray" aria-label="Capability statement document">
+    <div class="wrap">
+      <div class="cap-actions no-print">
+        <a class="btn btn-gold" href="assets/capability-statement.pdf" download="Sesson-Strategic-Solutions-Capability-Statement.pdf">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
+          Download Capability Statement (PDF)
+        </a>
+        <a class="btn btn-outline" href="#contact" data-nav="contact">Request a Consultation</a>
+      </div>
+
+      <div class="cap-sheet">
+        <div class="cap-head">
+          <div class="ch-name">SESSON STRATEGIC SOLUTIONS LLC</div>
+          <div class="ch-tag">Mission-Focused. Results-Driven.</div>
+          <div class="ch-meta">
+            <span>Capability Statement</span>
+            <span>Veteran-Owned Small Business</span>
+          </div>
+        </div>
+        <div class="cap-body">
+          <h3>COMPANY OVERVIEW</h3>
+          <p>Sesson Strategic Solutions LLC is a veteran-owned small business providing mission-ready training, leadership development, Section 508 compliance, and workforce development services to federal government agencies, Department of Defense organizations, military units, prime contractors, state and local government agencies, educational institutions, and commercial organizations. Founded and led by veterans, the company brings first-hand operational experience and a disciplined, results-driven approach to every engagement — delivering programs that strengthen readiness, build leaders, and ensure full accessibility compliance.</p>
+
+          <h3>CORE COMPETENCIES</h3>
+          <div class="cap-comp">
+            <div class="cc">
+              <h4>Military Training</h4>
+              <ul>
+                <li>Leadership Development</li>
+                <li>Mission Planning</li>
+                <li>Readiness Training</li>
+                <li>Staff Training</li>
+                <li>Exercise Development</li>
+              </ul>
+            </div>
+            <div class="cc">
+              <h4>Section 508 Compliance</h4>
+              <ul>
+                <li>Document Remediation</li>
+                <li>Compliance Training</li>
+                <li>Website Accessibility Reviews</li>
+                <li>Accessibility Consulting</li>
+              </ul>
+            </div>
+            <div class="cc">
+              <h4>Workforce Development</h4>
+              <ul>
+                <li>Workforce Readiness Programs</li>
+                <li>Skills Assessment &amp; Development</li>
+                <li>Organizational Effectiveness</li>
+                <li>Change Readiness</li>
+              </ul>
+            </div>
+            <div class="cc">
+              <h4>Professional Seminars</h4>
+              <ul>
+                <li>Leadership Development</li>
+                <li>Team Building</li>
+                <li>Communication</li>
+                <li>Workforce Readiness</li>
+                <li>Organizational Effectiveness</li>
+              </ul>
+            </div>
+          </div>
+
+          <h3>DIFFERENTIATORS</h3>
+          <ul class="plain">
+            <li><strong>Veteran-owned and veteran-led</strong> — leadership with first-hand military service and an operational understanding of readiness, discipline, and mission execution.</li>
+            <li><strong>Dual training and compliance expertise</strong> — training programs and Section 508 accessibility services delivered by one accountable partner.</li>
+            <li><strong>Contracting-ready delivery</strong> — structured programs, clear documentation, and measurable outcomes aligned to agency and DoD requirements.</li>
+            <li><strong>Flexible delivery</strong> — on-site, virtual, and hybrid engagements scaled for units, agencies, and enterprise teams.</li>
+          </ul>
+
+          <h3>WHO WE SERVE</h3>
+          <p>Federal Government Agencies · Department of Defense Organizations · Military Units · Prime Contractors · State and Local Government Agencies · Educational Institutions · Commercial Organizations</p>
+
+          <dl class="cap-info">
+            <div><dt>Business Type</dt><dd>Veteran-Owned Small Business (LLC)</dd></div>
+            <div><dt>Phone</dt><dd>[to be provided]</dd></div>
+            <div><dt>NAICS Codes</dt><dd>[to be provided]</dd></div>
+            <div><dt>Email</dt><dd>[to be provided]</dd></div>
+            <div><dt>UEI / CAGE</dt><dd>[to be provided]</dd></div>
+            <div><dt>Website</dt><dd>[to be provided]</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="cta-band">
+    <div class="wrap">
+      <div>
+        <h2>Ready to team with a veteran-owned partner?</h2>
+        <p>Send us your requirement or upcoming opportunity — we will respond with a clear, scoped consultation.</p>
+      </div>
+      <a class="btn btn-gold" href="#contact" data-nav="contact">Request a Consultation</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= CONTACT ============================= -->
+<section class="page" id="page-contact" data-page="contact" aria-label="Contact">
+  <div class="page-hero">
+    <img class="ph-img strong" src="assets/building.jpg" alt="" aria-hidden="true" />
+    <div class="wrap">
+      <span class="crumb">SESSON STRATEGIC SOLUTIONS LLC <b>/</b> CONTACT</span>
+      <h1>Let's Plan Your Mission-Ready Solution</h1>
+      <p>Contact us today to discuss your goals, training needs, or compliance requirements.</p>
+    </div>
+  </div>
+
+  <section class="band" aria-label="Contact form and details">
+    <div class="wrap contact-grid">
+      <div>
+        <div class="cinfo-card">
+          <h3>
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Get in Touch
+          </h3>
+          <div class="cinfo-row">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg>
+            <div><strong>Phone</strong><span>[to be provided]</span></div>
+          </div>
+          <div class="cinfo-row">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+            <div><strong>Email</strong><span>[to be provided]</span></div>
+          </div>
+          <div class="cinfo-row">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <div><strong>Location</strong><span>[to be provided] — serving clients nationwide, on-site, virtual &amp; hybrid</span></div>
+          </div>
+          <div class="cinfo-row">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <div><strong>Business Hours</strong><span>Mon – Fri, 8:00 AM – 5:00 PM (ET)</span></div>
+          </div>
+        </div>
+        <div class="cinfo-card">
+          <h3>
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="m9 11.5 2 2 4-4.5"/></svg>
+            Veteran-Owned Small Business
+          </h3>
+          <p style="margin:0;font-size:.94rem;color:var(--ink-soft);">Teaming and subcontracting inquiries from prime contractors are welcome. Download our capability statement for a one-page summary of qualifications.</p>
+        </div>
+      </div>
+
+      <div>
+        <h2 style="font-size:1.55rem;margin-bottom:1.2rem;">Send Us a Message</h2>
+        <form class="consult" id="consultForm" novalidate>
+          <div class="f-grid">
+            <div>
+              <label class="flabel" for="f-first">First Name <span class="req" aria-hidden="true">*</span></label>
+              <input class="finput" id="f-first" name="first_name" type="text" autocomplete="given-name" required />
+            </div>
+            <div>
+              <label class="flabel" for="f-last">Last Name <span class="req" aria-hidden="true">*</span></label>
+              <input class="finput" id="f-last" name="last_name" type="text" autocomplete="family-name" required />
+            </div>
+            <div>
+              <label class="flabel" for="f-email">Email <span class="req" aria-hidden="true">*</span></label>
+              <input class="finput" id="f-email" name="email" type="email" autocomplete="email" required />
+            </div>
+            <div>
+              <label class="flabel" for="f-phone">Phone</label>
+              <input class="finput" id="f-phone" name="phone" type="tel" autocomplete="tel" />
+            </div>
+            <div class="f-full">
+              <label class="flabel" for="f-service">Service of Interest</label>
+              <select class="finput" id="f-service" name="service">
+                <option value="">General Inquiry</option>
+                <option>Military Training</option>
+                <option>Leadership Development</option>
+                <option>Section 508 Compliance</option>
+                <option>Workforce Development</option>
+                <option>Professional Seminars</option>
+                <option>Teaming / Subcontracting</option>
+              </select>
+            </div>
+            <div class="f-full">
+              <label class="flabel" for="f-msg">Your Message <span class="req" aria-hidden="true">*</span></label>
+              <textarea class="finput" id="f-msg" name="message" required placeholder="Tell us about your goals, training needs, or compliance requirements…"></textarea>
+            </div>
+          </div>
+          <p class="form-note" id="formError" role="alert" style="display:none;color:#B3261E;font-weight:600;"></p>
+          <button class="btn btn-gold" type="submit" style="margin-top:1.2rem;width:100%;">
+            Submit Inquiry
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+          <p class="form-note">Fields marked <span style="color:#B3261E;">*</span> are required. Your information is used only to respond to your inquiry.</p>
+        </form>
+
+        <div class="thanks" id="formThanks" tabindex="-1" role="status">
+          <div class="t-icon">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+          </div>
+          <h3>Thank you — request received.</h3>
+          <p id="thanksText">Your consultation request has been received. A member of our team will review your requirements and follow up shortly.</p>
+          <button class="btn btn-outline" id="sendAnother" type="button">Send Another Message</button>
+        </div>
+      </div>
+
+      <div class="cap-strip">
+        <svg class="cs-ico" width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 13h6"/><path d="M9 17h6"/></svg>
+        <div>
+          <h3>Capability Statement</h3>
+          <p>Download our capability statement to learn more about our expertise, qualifications, and past performance.</p>
+        </div>
+        <a class="btn btn-gold" href="assets/capability-statement.pdf" download="Sesson-Strategic-Solutions-Capability-Statement.pdf">
+          Download PDF
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="foot-word">
+          <span class="mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0B1F3A" stroke-width="1.7" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="M12 6.1l1.75 3.55 3.92.57-2.84 2.77.67 3.9L12 15.05l-3.5 1.84.67-3.9-2.84-2.77 3.92-.57z" fill="#C89B3C" stroke="none"/></svg></span>
+          <span>
+            <span class="wm-name">SESSON</span><br />
+            <span class="wm-sub">STRATEGIC SOLUTIONS LLC</span>
+          </span>
+        </div>
+        <p class="fb-tag">Mission-Focused. Results-Driven.</p>
+        <p>Veteran-owned provider of military training, leadership development, Section 508 compliance, workforce development, and professional seminars.</p>
+        <div class="foot-social">
+          <a href="https://www.linkedin.com" target="_blank" rel="noopener" aria-label="Sesson Strategic Solutions on LinkedIn">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4V8h4"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+        </div>
+      </div>
+      <nav aria-label="Footer">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#home" data-nav="home">Home</a></li>
+          <li><a href="#about" data-nav="about">About Us</a></li>
+          <li><a href="#services" data-nav="services">Services</a></li>
+          <li><a href="#capability" data-nav="capability">Capability Statement</a></li>
+          <li><a href="#contact" data-nav="contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h3>Services</h3>
+        <ul>
+          <li><a href="#services" data-nav="services" data-scrollto="svc-military">Military Training</a></li>
+          <li><a href="#services" data-nav="services" data-scrollto="svc-leadership">Leadership Development</a></li>
+          <li><a href="#services" data-nav="services" data-scrollto="svc-workforce">Workforce Development</a></li>
+          <li><a href="#services" data-nav="services" data-scrollto="svc-508">Section 508 Compliance</a></li>
+          <li><a href="#services" data-nav="services" data-scrollto="svc-seminars">Professional Seminars</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul class="foot-contact">
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg>
+            <span>Phone: [to be provided]</span>
+          </li>
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+            <span>Email: [to be provided]</span>
+          </li>
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18z"/></svg>
+            <span>Serving clients nationwide — on-site, virtual &amp; hybrid delivery</span>
+          </li>
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="m9 11.5 2 2 4-4.5"/></svg>
+            <span>Veteran-Owned Small Business</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2025 Sesson Strategic Solutions LLC. All rights reserved.</span>
+      <span>Mission-Focused. Results-Driven.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  var PAGES = {
+    home: {
+      title: "Sesson Strategic Solutions LLC | Mission-Ready Training & Section 508 Compliance",
+      desc: "Sesson Strategic Solutions LLC is a veteran-owned small business providing military training, leadership development, Section 508 compliance, workforce development, and professional seminars. Mission-Focused. Results-Driven."
+    },
+    about: {
+      title: "About Us | Sesson Strategic Solutions LLC",
+      desc: "Learn about Sesson Strategic Solutions LLC — a veteran-owned small business built on service, discipline, and results. Our mission, story, values, and expertise."
+    },
+    services: {
+      title: "Services | Sesson Strategic Solutions LLC",
+      desc: "Military training, leadership development, Section 508 compliance, workforce development, and professional seminars from a veteran-owned partner trusted by federal agencies, DoD organizations, and prime contractors."
+    },
+    capability: {
+      title: "Capability Statement | Sesson Strategic Solutions LLC",
+      desc: "Download the Sesson Strategic Solutions LLC capability statement: company overview, core competencies, differentiators, and corporate data for contracting officers and teaming partners."
+    },
+    contact: {
+      title: "Contact — Request a Consultation | Sesson Strategic Solutions LLC",
+      desc: "Request a consultation with Sesson Strategic Solutions LLC for military training, workforce development, Section 508 compliance, or professional seminars."
+    }
+  };
+
+  var metaDesc = document.querySelector('meta[name="description"]');
+  var menuBtn = document.getElementById("menuBtn");
+  var mobileMenu = document.getElementById("mobileMenu");
+  var iconOpen = document.getElementById("menuIconOpen");
+  var iconClose = document.getElementById("menuIconClose");
+  var pendingScroll = null;
+  var pendingService = null;
+
+  function closeMenu() {
+    mobileMenu.classList.remove("open");
+    menuBtn.setAttribute("aria-expanded", "false");
+    menuBtn.setAttribute("aria-label", "Open navigation menu");
+    iconOpen.style.display = "";
+    iconClose.style.display = "none";
+  }
+
+  menuBtn.addEventListener("click", function () {
+    var open = mobileMenu.classList.toggle("open");
+    menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    menuBtn.setAttribute("aria-label", open ? "Close navigation menu" : "Open navigation menu");
+    iconOpen.style.display = open ? "none" : "";
+    iconClose.style.display = open ? "" : "none";
+  });
+
+  function showPage(name, pushHash) {
+    if (!PAGES[name]) name = "home";
+    var sections = document.querySelectorAll(".page");
+    for (var i = 0; i < sections.length; i++) {
+      sections[i].classList.toggle("active", sections[i].getAttribute("data-page") === name);
+    }
+    var links = document.querySelectorAll("[data-nav]");
+    for (var j = 0; j < links.length; j++) {
+      if (links[j].getAttribute("data-nav") === name && links[j].tagName === "A" && !links[j].classList.contains("btn")) {
+        links[j].setAttribute("aria-current", "page");
+      } else {
+        links[j].removeAttribute("aria-current");
+      }
+    }
+    document.title = PAGES[name].title;
+    if (metaDesc) metaDesc.setAttribute("content", PAGES[name].desc);
+    closeMenu();
+    if (pushHash && location.hash !== "#" + name) {
+      history.pushState(null, "", "#" + name);
+    }
+    if (pendingScroll) {
+      var target = document.getElementById(pendingScroll);
+      pendingScroll = null;
+      if (target) {
+        setTimeout(function () { target.scrollIntoView({ behavior: "smooth", block: "start" }); }, 60);
+        return;
+      }
+    }
+    window.scrollTo(0, 0);
+    var active = document.querySelector(".page.active");
+    if (active) {
+      var h = active.querySelector("h1");
+      if (h) { h.setAttribute("tabindex", "-1"); }
+    }
+  }
+
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest ? e.target.closest("a[data-nav]") : null;
+    if (!a) return;
+    var page = a.getAttribute("data-nav");
+    if (!PAGES[page]) return;
+    e.preventDefault();
+    if (a.getAttribute("data-scrollto")) pendingScroll = a.getAttribute("data-scrollto");
+    if (a.getAttribute("data-service")) pendingService = a.getAttribute("data-service");
+    showPage(page, true);
+    if (pendingService) {
+      var sel = document.getElementById("f-service");
+      if (sel) {
+        for (var k = 0; k < sel.options.length; k++) {
+          if (sel.options[k].text === pendingService) { sel.selectedIndex = k; break; }
+        }
+      }
+      pendingService = null;
+    }
+  });
+
+  window.addEventListener("hashchange", function () {
+    var name = (location.hash || "#home").replace("#", "");
+    if (PAGES[name]) showPage(name, false);
+  });
+
+  /* Initial route */
+  var initial = (location.hash || "#home").replace("#", "");
+  showPage(PAGES[initial] ? initial : "home", false);
+
+  /* ---------- Consultation form (demo) ---------- */
+  var form = document.getElementById("consultForm");
+  var thanks = document.getElementById("formThanks");
+  var thanksText = document.getElementById("thanksText");
+  var formError = document.getElementById("formError");
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var first = document.getElementById("f-first").value.trim();
+    var last = document.getElementById("f-last").value.trim();
+    var email = document.getElementById("f-email").value.trim();
+    var msg = document.getElementById("f-msg").value.trim();
+    var emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if (!first || !last || !emailOk || !msg) {
+      formError.textContent = "Please complete your first and last name, a valid email address, and a brief message so we can respond to your inquiry.";
+      formError.style.display = "block";
+      formError.scrollIntoView({ behavior: "smooth", block: "center" });
+      return;
+    }
+    formError.style.display = "none";
+    thanksText.textContent = "Thank you, " + first + ". Your inquiry has been received. A member of our team will review your requirements and follow up shortly.";
+    form.style.display = "none";
+    thanks.classList.add("show");
+    thanks.focus();
+    thanks.scrollIntoView({ behavior: "smooth", block: "center" });
+  });
+
+  document.getElementById("sendAnother").addEventListener("click", function () {
+    form.reset();
+    thanks.classList.remove("show");
+    form.style.display = "";
+    document.getElementById("f-first").focus();
+  });
+})();
+</script>
+</body>
+</html>
